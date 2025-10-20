@@ -17,7 +17,7 @@
   "devDependencies": {
     "@vitejs/plugin-vue": "^6.0.1",
     "prettier-plugin-tailwindcss": "^0.6.14",
-    "vite": "^7.1.5",
+    "vite": "^7.1.11",
     "vite-plugin-vuetify": "^2.1.2"
   }
 }
